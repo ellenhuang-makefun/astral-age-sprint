@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.astral-audio.wav
+still-*.png
+muse-usage.jsonl
+transcripts.tar.gz
+bundle.tar.gz
